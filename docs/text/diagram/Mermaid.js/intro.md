@@ -73,6 +73,21 @@ sequenceDiagram
 
 ---
 
+## 状態遷移図 (State Diagram)
+
+オブジェクトのライフサイクルにおける状態遷移を表現します。
+
+```mermaid
+stateDiagram-v2
+    [*] --> Off
+    Off --> On: ボタンを押す
+    On --> Off: ボタンをもう一度押す
+```
+
+[詳細](/docs/text/diagram/Mermaid.js/State)
+
+---
+
 ## フローチャート (flowchart)
 
 プロセスやタスクの流れを視覚的に表現するのに使われます。
@@ -93,26 +108,6 @@ graph TD
     B -- いいえ --> D[処理2];
     C --> E[終了];
     D --> E;
-```
-
----
-
-## ステート図 (stateDiagram-v2)
-
-オブジェクトのライフサイクルにおける状態遷移を表現します。
-
-```
-stateDiagram-v2
-    [*] --> Off
-    Off --> On: ボタンを押す
-    On --> Off: ボタンをもう一度押す
-```
-
-```mermaid
-stateDiagram-v2
-    [*] --> Off
-    Off --> On: ボタンを押す
-    On --> Off: ボタンをもう一度押す
 ```
 
 ---
