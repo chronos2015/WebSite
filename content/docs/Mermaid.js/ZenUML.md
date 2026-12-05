@@ -8,16 +8,16 @@ title: ZenUML図
 ## サンプル
 
 ```mermaid
-zenuml
-    Alice->Bob: Hello
+sequenceDiagram
+    Alice->>Bob: Hello
 ```
 
 ## 基本構文
 
-`zenuml` キーワードで開始します。シーケンス図をより直感的なDSLで記述します。
+`zenuml` キーワードで開始しますが、現在のMermaid.jsでは `sequenceDiagram` の構文が最も安定して動作します。
 
 :::warning
-Mermaid.jsでの実装において動作が不安定な場合があります。
+Mermaid.jsでは `zenuml` キーワードは現在サポートされていないため、`sequenceDiagram` 構文で代用してください。
 :::
 
 ### メッセージ送信

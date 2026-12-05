@@ -10,19 +10,25 @@ title: 要件図
 ```mermaid
 requirementDiagram
 
-    requirement req1 {
-    id: 1
-    text: ログイン機能
+requirement req1 {
+    id: "1"
+    text: "ログイン機能"
     risk: low
     verifymethod: inspection
-    }
+}
 
-    element component {
-    type: simulation
-    }
+element component {
+    type: "simulation"
+}
 
-    component - satisfies -> req1
+component - satisfies -> req1
 ```
+
+`requirementDiagram` はMermaid v12.4.1でも利用できる図の種類です。上記は公式ドキュメントの構文に沿い、日本語の要件テキストを引用符で囲んだ例です。レンダリングエラーが続く場合は、表示側が実際に読み込んでいるMermaidのバージョンも確認してください。
+
+## 参照
+
+[Mermaid公式ドキュメント: Requirement Diagram](https://mermaid.js.org/syntax/requirementDiagram.html)
 
 ## 基本構文
 

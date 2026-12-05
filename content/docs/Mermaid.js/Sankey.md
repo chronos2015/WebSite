@@ -8,16 +8,10 @@ title: サンキー図
 ## サンプル
 
 ```mermaid
----
-config:
-  sankey:
-    showValues: true
----
 sankey-beta
-
-エネルギー源,電力,100
-電力,工場,70
-電力,家庭,30
+"Energy Source","Electricity",100
+"Electricity","Factory",70
+"Electricity","Home",30
 ```
 
 ## 基本構文
@@ -25,10 +19,11 @@ sankey-beta
 `sankey-beta` キーワードで開始します。フローの量を可視化します。
 
 ### データの定義
-`ソースノード,ターゲットノード,値` の形式で流れを記述します。
+`"ソースノード","ターゲットノード",値` の形式で流れを記述します。
+ノード名は必ず引用符（`"`）で囲んで記述してください。また、現在のMermaid.jsの実装では日本語のノード名が解析エラーになる場合があるため、アルファベットでの記述を推奨します。
 
 ```
-source,target,value
+"Source","Target",Value
 ```
 
 ## 設定
