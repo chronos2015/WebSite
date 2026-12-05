@@ -1,4 +1,6 @@
 ---
+date: 2025-10-14
+
 slug: Diffusion-1
 title: 拡散モデルについて(1)
 ---

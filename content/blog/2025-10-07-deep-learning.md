@@ -1,4 +1,6 @@
 ---
+date: 2025-10-07
+
 slug: deepLearning
 title: ディープラーニングについて
 ---

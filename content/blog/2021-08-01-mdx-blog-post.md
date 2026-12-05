@@ -1,4 +1,6 @@
 ---
+date: 2021-08-01
+
 slug: mdx-blog-post
 title: MDX Blog Post
 authors: [slorber]
@@ -20,3 +22,4 @@ For example, use JSX to create an interactive button:
 ```jsx
 <button onClick={() => alert('button clicked!')}>Click me!</button>
 ```
+
