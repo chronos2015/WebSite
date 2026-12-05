@@ -4,7 +4,7 @@ layout: hextra-home
 ---
 
 {{< hextra/hero-badge >}}
-  <span>トップ</span>
+  トップ
 {{< /hextra/hero-badge >}}
 
 {{< hextra/hero-headline >}}
