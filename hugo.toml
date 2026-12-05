@@ -1,6 +1,8 @@
 baseURL = 'http://risc.s602.xrea.com/'
+defaultContentLanguage = 'ja'
 locale = 'ja-jp'
 title = 'The Stacks'
+disablePathToLower = true
 [module]
   [[module.imports]]
     path = "github.com/imfing/hextra"
