@@ -1,0 +1,42 @@
+{{- $source := strings.TrimSpace .Inner -}}
+{{- $diagramType := "plantuml" -}}
+{{- if strings.HasPrefix $source "@startditaa" -}}
+  {{- $diagramType = "ditaa" -}}
+  {{- $source = strings.TrimPrefix "@startditaa" $source -}}
+  {{- $source = strings.TrimSpace $source -}}
+  {{- $source = strings.TrimSuffix "@endditaa" $source -}}
+  {{- $source = strings.TrimSpace $source -}}
+{{- end -}}
+{{- $url := printf "https://kroki.io/%s/svg" $diagramType -}}
+{{- $options := dict
+  "method" "POST"
+  "body" $source
+  "headers" (dict "Content-Type" "text/plain")
+  "timeout" "30s"
+-}}
+{{- $result := try (resources.GetRemote $url $options) -}}
+{{- $renderFailed := or $result.Err (not $result.Value) -}}
+
+<div class="plantuml-diagram hx:mt-6">
+  {{- if $renderFailed -}}
+    {{- if $result.Err -}}
+      {{- warnf "PlantUML rendering failed for %q: %s" .Page.File.Path $result.Err -}}
+    {{- else -}}
+      {{- warnf "PlantUML rendering returned no image for %q" .Page.File.Path -}}
+    {{- end -}}
+    <p role="status">PlantUML図を描画できませんでした。ソースを確認してください。</p>
+  {{- else -}}
+    {{- with $result.Value -}}
+      <img src="{{ .RelPermalink }}" alt="PlantUML図" />
+    {{- end -}}
+  {{- end -}}
+  <details class="plantuml-source" {{ if $renderFailed }}open{{ end }}>
+    <summary>PlantUMLソース</summary>
+    <div class="hextra-code-block hx:relative hx:mt-2 hx:group/code">
+      {{- partial "components/codeblock" (dict "content" .Inner "options" .Options "lang" .Type) -}}
+      {{- if or (eq site.Params.highlight.copy.enable nil) (site.Params.highlight.copy.enable) -}}
+        {{- partialCached "components/codeblock-copy-button" (dict "filename" "") "" -}}
+      {{- end -}}
+    </div>
+  </details>
+</div>
