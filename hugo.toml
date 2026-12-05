@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'http://risc.s602.xrea.com/'
 locale = 'ja-jp'
 title = 'The Stacks'
 [module]
