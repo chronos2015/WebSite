@@ -1,6 +1,6 @@
 ---
 id: mermaid.js
-title: mermaid.jsで記載できる全種類の図形とサンプル
+title: mermaid.js
 ---
 
 mermaid.jsでは、フローチャート、シーケンス図、クラス図、ステート図、ガントチャート、円グラフなど、さまざまな種類の図形を作成できます。\
