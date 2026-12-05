@@ -1,7 +1,16 @@
-{{- $url := "https://kroki.io/plantuml/svg" -}}
+{{- $source := strings.TrimSpace .Inner -}}
+{{- $diagramType := "plantuml" -}}
+{{- if strings.HasPrefix $source "@startditaa" -}}
+  {{- $diagramType = "ditaa" -}}
+  {{- $source = strings.TrimPrefix "@startditaa" $source -}}
+  {{- $source = strings.TrimSpace $source -}}
+  {{- $source = strings.TrimSuffix "@endditaa" $source -}}
+  {{- $source = strings.TrimSpace $source -}}
+{{- end -}}
+{{- $url := printf "https://kroki.io/%s/svg" $diagramType -}}
 {{- $options := dict
   "method" "POST"
-  "body" .Inner
+  "body" $source
   "headers" (dict "Content-Type" "text/plain")
   "timeout" "30s"
 -}}
