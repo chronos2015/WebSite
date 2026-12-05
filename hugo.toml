@@ -1,0 +1,6 @@
+baseURL = 'https://example.org/'
+locale = 'ja-jp'
+title = 'The Stacks'
+[module]
+  [[module.imports]]
+    path = "github.com/imfing/hextra"
