@@ -1,8 +1,9 @@
 {
   "label": "テキスト",
-  "position": 4,
+  "position": 5,
   "link": {
     "type": "generated-index",
-    "description": "プログラムなどで使われるテキスト表現について解説します。"
+    "slug": "/text",
+    "description": "プログラムなどで使われるテキストのフォーマットなどについて解説します。"
   }
 }

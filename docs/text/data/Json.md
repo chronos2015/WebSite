@@ -3,11 +3,7 @@ slug: Json
 title: Json
 ---
 
-## Jsonの書式や書き方について簡単に解説して
-
 JSONは、JavaScript Object Notationの略で、軽量なデータ交換フォーマットです。人間にとっても読みやすく、機械にとっても解析しやすい形式が特徴で、Web APIのデータ送受信など、様々な場面で利用されています。
-
-{/* truncate */}
 
 ### JSONの基本的な書式ルール
 
@@ -85,3 +81,33 @@ JSONは、JavaScript Object Notationの略で、軽量なデータ交換フォ�
   * **末尾のカンマに注意**：配列やオブジェクトの最後の要素の後にカンマを付けると、構文エラーになります。
 
 JSONは非常にシンプルなルールで構成されているため、初心者でも比較的簡単に習得できます。これらの基本的なルールを押さえておけば、JSONデータを読み書きできるようになるでしょう。
+
+## EBNFによる表記例
+
+```pumld
+@startebnf
+json  = value ;
+value = array | object | NULL | TRUE | FALSE | NUMBER | STRING;
+array = "[", [ value, { ",", value } ], "]" ;
+object = "{", [ member, { ",", member } ], "}" ;
+NULL  = "n", "u", "l", "l" ;
+TRUE  = "t", "r", "u", "e" ;
+FALSE = "f", "a", "l", "s", "e" ;
+NUMBER = [ "-" ], INT, [ FRAC ], [ EXP ] ;
+STRING = '"', {CHARACTER}, '"' ;
+member = STRING, ":", STRING ;
+INT = "0" | DIGIT1-9 , { DIGIT } ;
+FRAC = "." , DIGIT , { DIGIT } ;
+EXP = ( "e" | "E" ) , [ "+" | "-" ] , DIGIT , { DIGIT } ;
+CHARACTER = ?%x20-21? | ?%x23-5B? | ?%x5D-10FFFF? | ( "\", ('"' | "\" | "/" | "b" | "f" | "n" | "r" | "t" | "u", HEX, HEX, HEX, HEX) ) ;
+DIGIT1-9 = "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
+DIGIT = "0" | DIGIT1-9 ;
+HEX = digit | "A" | "B" | "C" | "D" | "E" | "F" ;
+@endebnf
+```
+
+### まとめ
+
+データ交換には、**JSON**のような標準的なテキスト形式が適しています。JSONは、どのシステムでも広くサポートされており、特別な処理なしで簡単にデータをやり取りできます。
+
+一方、JSONBはデータベース内部でのみ利用する形式であり、**データ交換には向いていません**。外部とやり取りする際には、JSONBをJSONに変換し、JSONとして送信するのがベストプラクティスです。
