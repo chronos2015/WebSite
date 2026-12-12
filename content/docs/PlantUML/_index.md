@@ -1,6 +1,6 @@
 ---
 id: PlantUML
-title: PlantUMLで描ける図表の種類とサンプル
+title: PlantUML
 ---
 
 PlantUMLでは、テキスト形式でさまざまな種類のUML図や、UML以外のダイアグラムを描くことができます。
@@ -28,7 +28,7 @@ stop
 @enduml
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Uml/Activity)
+[詳細](/docs/PlantUML/Uml/Activity/)
 
 ---
 
@@ -46,7 +46,7 @@ A -l-> C : associates
 @enduml
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Uml/Class)
+[詳細](/docs/PlantUML/Uml/Class)
 
 ---
 
@@ -64,7 +64,7 @@ BE -l-> DB : SQLクエリ
 @enduml
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Uml/Component)
+[詳細](/docs/PlantUML/Uml/Component)
 
 ---
 
@@ -89,7 +89,7 @@ BE -r-> "MySQL" : JDBC
 @enduml
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Uml/Deployment)
+[詳細](/docs/PlantUML/Uml/Deployment)
 
 ---
 
@@ -113,7 +113,7 @@ car -r- house : is owned by
 @enduml
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Uml/Object)
+[詳細](/docs/PlantUML/Uml/Object)
 
 ---
 
@@ -130,7 +130,7 @@ Alice <-- Bob: Another Response
 @enduml
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Uml/Sequence)
+[詳細](/docs/PlantUML/Uml/Sequence)
 
 ---
 
@@ -147,7 +147,7 @@ Sleeping --> Idle : wake up
 @enduml
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Uml/State)
+[詳細](/docs/PlantUML/Uml/State)
 
 ---
 
@@ -171,7 +171,7 @@ customer --> review
 @enduml
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Uml/UseCase)
+[詳細](/docs/PlantUML/Uml/UseCase)
 
 ---
 
@@ -195,7 +195,7 @@ package "サーバー側" {
 @enduml
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Architecture)
+[詳細](/docs/PlantUML/Architecture)
 
 ---
 
@@ -220,7 +220,7 @@ package "サーバー側" {
 @endwbs
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Breakdown)
+[詳細](/docs/PlantUML/Breakdown)
 
 ---
 
@@ -240,7 +240,7 @@ product ||-l-o{ order_item : lists
 @enduml
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Entity)
+[詳細](/docs/PlantUML/Entity)
 
 ---
 
@@ -258,7 +258,7 @@ product ||-l-o{ order_item : lists
 @endgantt
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Gantt)
+[詳細](/docs/PlantUML/Gantt)
 
 ---
 
@@ -272,7 +272,7 @@ Jsonは最近よく使われるデータフォーマットの一種でplantUML�
 @endjson
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Json)
+[詳細](/docs/PlantUML/Json)
 
 ---
 
@@ -290,7 +290,7 @@ Jsonは最近よく使われるデータフォーマットの一種でplantUML�
 @endmindmap
 ```
 
-[詳細](/docs/text/diagram/PlantUML/MindMap)
+[詳細](/docs/PlantUML/MindMap)
 
 ---
 
@@ -319,7 +319,7 @@ node "DBサーバー"
 @enduml
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Network)
+[詳細](/docs/PlantUML/Network)
 
 ---
 
@@ -350,7 +350,7 @@ Lamp is OFF
 @enduml
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Timing)
+[詳細](/docs/PlantUML/Timing)
 
 ---
 
@@ -373,7 +373,7 @@ Webページやアプリケーションの画面レイアウトを簡易的に�
 @endsalt
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Wireframe)
+[詳細](/docs/PlantUML/Wireframe)
 
 ---
 
@@ -392,7 +392,7 @@ address:
 @endyaml
 ```
 
-[詳細](/docs/text/diagram/PlantUML/Yaml)
+[詳細](/docs/PlantUML/Yaml)
 
 ## ディターア図 (Diagrams that are Assembled Ascii Art)
 
@@ -406,6 +406,5 @@ address:
 +----------+ +----------+ +----------+ *----------* \----------/ ++----+
 @endditaa
 ```
-![サンプル](https://www.plantuml.com/plantuml/png/SoWkIImgISaiIKpaqjQ50sq5t1mj14TBGH_1YO4gq-QgKN39JovDpSqhKQW1GfV4aiIanE9KCCTJtry11C0S8C33gG4QL9rIYn2iBaRcPERN4ZH8MnjCa-Mr60H77sWGn6iEgNafuD020000)
 
-[詳細](/docs/text/diagram/PlantUML/Diagrams)
+[詳細](/docs/PlantUML/Diagrams)
